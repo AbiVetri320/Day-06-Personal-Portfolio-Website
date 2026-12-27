@@ -35,7 +35,7 @@ Here are some projects I have developed during my learning journey:
 | Weather App | [View Project](YOUR_GITHUB_LINK) |
 | Expense Tracker | [View Project](YOUR_GITHUB_LINK) |
 | Student Management System | [View Project](YOUR_GITHUB_LINK) |
-| Notes App | [View Project](YOUR_GITHUB_LINK) |
+
 
 ## 📂 Project Structure
 
